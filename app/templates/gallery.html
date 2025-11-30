@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 style="text-align:center; margin-bottom: 25px;">Gallery</h1>
+
+{% if files|length == 0 %}
+<p style="text-align:center; opacity:.6;">Belum ada gambar yang diproses.</p>
+{% else %}
+
+<div class="gallery-grid">
+    {% for f in files %}
+        <div class="gallery-item">
+            <img src="/media_out/{{ f }}" alt="{{ f }}">
+            <p class="filename">{{ f }}</p>
+            <a href="/media_out/{{ f }}" download class="btn-download-modern">
+                <span class="download-icon">⬇️</span>
+                <span>Download</span>
+            </a>
+        </div>
+    {% endfor %}
+</div>
+
+{% endif %}
+
+{% endblock %}

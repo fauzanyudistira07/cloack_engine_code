@@ -1,0 +1,215 @@
+/* ============================
+   GLOBAL
+============================ */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f3f5f7;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 14px;
+    padding: 40px 50px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+/* ============================
+   NAVBAR
+============================ */
+
+.navbar {
+    background: #ffffff;
+    padding: 16px 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    display: flex;
+    gap: 20px;
+    font-size: 1.05rem;
+}
+
+.navbar a {
+    color: #2a4d69;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ============================
+   UPLOAD CONTAINER
+============================ */
+
+.upload-container {
+    max-width: 480px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.upload-container h1 {
+    text-align: center;
+    margin-bottom: 32px;
+    font-size: 1.8rem;
+    color: #2a4d69;
+}
+
+.upload-form .form-group {
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.upload-form label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #2a4d69;
+}
+
+.upload-form input[type="file"] {
+    margin-top: 6px;
+}
+
+/* ============================
+   BUTTONS
+============================ */
+
+.btn-upload {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.15s ease;
+}
+
+/* Normal */
+.btn-normal {
+    background: linear-gradient(90deg, #2a4d69, #4b86b4);
+    color: #fff;
+}
+
+.btn-normal:hover {
+    transform: translateY(-2px) scale(1.02);
+    background: linear-gradient(90deg, #4b86b4, #2a4d69);
+}
+
+/* ULTRA Button */
+.btn-ultra {
+    background: linear-gradient(90deg, #8b0030, #d1006b);
+    color: #fff;
+    margin-top: 10px;
+}
+
+.btn-ultra:hover {
+    transform: translateY(-2px) scale(1.02);
+    background: linear-gradient(90deg, #d1006b, #8b0030);
+}
+
+/* Modern Download Button */
+.btn-download-modern {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 10px 22px;
+    background: linear-gradient(90deg, #4b86b4 0%, #2a4d69 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(42,77,105,0.08);
+    transition: background 0.18s, transform 0.13s, box-shadow 0.18s;
+    cursor: pointer;
+}
+
+.btn-download-modern:hover {
+    background: linear-gradient(90deg, #2a4d69 0%, #4b86b4 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px rgba(42,77,105,0.13);
+}
+
+.download-icon {
+    font-size: 1.2em;
+    margin-right: 2px;
+}
+
+/* ============================
+   GALLERY GRID
+============================ */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.gallery-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.filename {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    opacity: .7;
+}
+
+/* ============================
+   LOADING OVERLAY
+============================ */
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    z-index: 9999;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.loading-text {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 600px) {
+    .container, .upload-container {
+        padding: 20px 18px;
+    }
+    .upload-container h1 {
+        font-size: 1.4rem;
+    }
+}

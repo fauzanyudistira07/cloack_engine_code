@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="upload-container">
+    <h1>AI Cloak Full</h1>
+
+    <!-- NORMAL PROTECT FORM -->
+    <form id="normalForm" action="/upload_normal" method="post" enctype="multipart/form-data" class="upload-form">
+        <div class="form-group">
+            <label>Pilih Gambar:</label>
+            <input type="file" name="file" id="file_normal" required>
+        </div>
+        <button type="submit" class="btn-upload btn-normal">Protect (Normal)</button>
+    </form>
+
+    <hr style="margin: 30px 0; opacity: .3;">
+
+    <!-- ULTRA PROTECT FORM -->
+    <form id="ultraForm" action="/upload_ultra" method="post" enctype="multipart/form-data" class="upload-form">
+        <div class="form-group">
+            <label>Pilih Gambar:</label>
+            <input type="file" name="file" id="file_ultra" required>
+        </div>
+        <button type="submit" class="btn-upload btn-ultra">🔥 ULTRA Protect</button>
+    </form>
+</div>
+
+<!-- LOADING OVERLAY -->
+<div id="loadingOverlay" class="loading-overlay" style="display:none;">
+    <div class="loading-text">Processing... Please wait</div>
+</div>
+
+{% endblock %}

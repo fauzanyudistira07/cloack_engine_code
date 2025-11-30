@@ -1,0 +1,46 @@
+# === DEEP LEARNING CORE ===
+torch
+torchvision
+
+# === FACE EMBEDDING & DETECTOR ===
+facenet-pytorch
+mtcnn
+
+# === ADVERSARIAL ATTACK / CLOAK ENGINE ===
+foolbox
+advertorch
+
+# === CRYPTOGRAPHIC INVISIBLE WATERMARK (steganography, DWT) ===
+cryptography
+stegano
+PyWavelets
+
+# === IMAGE PROCESSING ===
+numpy
+opencv-python
+Pillow
+scikit-image
+
+# === WEB BACKEND & TEMPLATING ===
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+
+# === FRONTEND (minimal JS handled) ===
+requests
+
+# === WORKER / SCHEDULER ===
+apscheduler
+
+# === UTILITIES ===
+tqdm
+loguru
+python-dotenv
+sqlalchemy
+alembic
+
+# === VISUAL & TEST ===
+matplotlib
+
+# NOTE: If you cannot install torch/facenet, you can still run fallback behavior.
